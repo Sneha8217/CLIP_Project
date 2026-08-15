@@ -1,0 +1,7 @@
+Flask==3.1.2
+requests==2.32.5
+deep-translator==1.11.4
+gTTS==2.5.4
+python-dotenv==1.2.1
+# This file was generated to document the packages installed into the project's .venv
+# Use `D:\12345_project\backend\.venv\Scripts\python -m pip install -r requirements-local.txt`

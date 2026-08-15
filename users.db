@@ -1,0 +1,9 @@
+import sqlite3
+conn = sqlite3.connect("users.db")
+cur = conn.cursor()
+cur.execute("CREATE TABLE IF NOT EXISTS users (username TEXT, password TEXT)")
+cur.execute("INSERT INTO users (username, password) VALUES (?, ?)", ("admin", "12345"))
+conn.commit()
+conn.close()
+print("User created!")
+
